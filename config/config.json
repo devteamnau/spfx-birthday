@@ -9,10 +9,28 @@
           "manifest": "./src/webparts/birthday/BirthdayWebPart.manifest.json"
         }
       ]
+    },
+    "new-joiner-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/newJoiner/NewJoinerWebPart.js",
+          "manifest": "./src/webparts/newJoiner/NewJoinerWebPart.manifest.json"
+        }
+      ]
+    },
+    "calendar-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/calendar/CalendarWebPart.js",
+          "manifest": "./src/webparts/calendar/CalendarWebPart.manifest.json"
+        }
+      ]
     }
   },
   "externals": {},
   "localizedResources": {
-    "BirthdayWebPartStrings": "lib/webparts/birthday/loc/{locale}.js"
+    "BirthdayWebPartStrings": "lib/webparts/birthday/loc/{locale}.js",
+    "NewJoinerWebPartStrings": "lib/webparts/newJoiner/loc/{locale}.js",
+    "CalendarWebPartStrings": "lib/webparts/calendar/loc/{locale}.js"
   }
 }
