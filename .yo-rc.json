@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "20.19.4",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "spfx-birthday",
+    "libraryId": "a0dfb064-0cd9-479a-9dba-861915ae66c1",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "spfx-birthday",
+    "solutionShortDescription": "spfx-birthday description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}
